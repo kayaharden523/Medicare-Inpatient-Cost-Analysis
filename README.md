@@ -2,7 +2,7 @@
 
 An end-to-end healthcare data analytics project evaluating inpatient hospital utilization, Diagnosis Related Group (DRG) reimbursement patterns, hospital charge markup ratios, and urban-vs.-rural cost disparities across the United States using **SQL (SQLite)** and **Power BI**.
 
-![Medicare Inpatient Cost & Utilization Dashboard](dashboard.png)
+![Medicare Inpatient Cost & Utilization Dashboard](Dashboard.png)
 
 ---
 
